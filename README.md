@@ -1,6 +1,6 @@
 # Search Engine on AWS
 
-Scalable text search service that indexes documents and exposes REST endpoints to retrieve results using keyword-based ranking.
+Scalable text search service that indexes documents and exposes REST APIs to retrieve keyword-based search results using a cloud-based architecture.
 
 ---
 
