@@ -1,0 +1,11 @@
+# Java
+*.class
+*.jar
+target/
+
+# Env
+.env
+
+# IDE
+.idea/
+.vscode/
